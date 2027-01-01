@@ -23,6 +23,10 @@ python sku_check.py example.csv
 
 第 4 条可以回到原表核查是否重复导入。第 5 条记录里的石绿马克杯有两个库存数，先核实哪个数有效。第 6 条缺少编号，不能按名称合并。
 
+如果列名是“商品编码”，运行 `python sku_check.py goods.csv --column 商品编码`，再按输出的记录号回到原表核对。
+
+[反馈使用问题或说明你想检查的表格](https://github.com/genesis-sheet-lab/genesis-sku-check/issues/new/choose)。反馈会公开，请只写虚构的两三行数据和预期结果，不要上传原表、客户资料或联系方式。
+
 ## 换成自己的数据
 
 1. 备份工作簿，将要检查的单个工作表另存为 CSV UTF-8，保留表头。先检查导出文件中的货号是否完整。
