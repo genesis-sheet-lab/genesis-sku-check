@@ -1,0 +1,48 @@
+name: 商品表检查反馈
+description: 说明想检查的数据问题、期望的输出，或反馈小样的异常。
+title: "[商品表反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里的内容对所有人公开。请只使用虚构的字段和例子。
+        不要附原表、真实订单、客户资料、邮箱、联系方式、付款信息、令牌或私有链接。
+        项目会读取公开反馈的编号和所选分类，整理需求和回复草稿。
+  - type: dropdown
+    id: use-case
+    attributes:
+      label: 你在检查什么
+      options:
+        - SKU 重复或缺失
+        - 同一货号的内容冲突
+        - 两张表的差异
+        - 空行、空格和重复行
+        - 程序报错或使用问题
+        - 其他表格问题
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: 哪一步遇到困难
+      description: 可写操作步骤、虚构的字段名与两三行虚构例子。不要上传文件。
+      placeholder: 比如同一货号有两个不同的库存数，我想找到两条记录在原表中的位置。
+    validations:
+      required: true
+  - type: textarea
+    id: desired
+    attributes:
+      label: 希望得到什么结果
+      placeholder: 比如按记录号列出冲突字段，保留编号里的前导零。
+    validations:
+      required: true
+  - type: dropdown
+    id: purpose
+    attributes:
+      label: 希望如何处理
+      options:
+        - 记录建议，无需回复
+        - 请在本帖说明小样如何使用
+        - 请在本帖说明现有工具能否处理该需求
+    validations:
+      required: true
